@@ -1,0 +1,333 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.profile-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 350px;
+    /* Slightly wider */
+    transition: transform 0.3s ease;
+    /* Removed card entrance animation to let items stagger */
+}
+
+.profile-card:hover {
+    transform: translateY(-10px);
+}
+
+.image-container {
+    margin-bottom: 20px;
+    /* Float animation moved to img or kept here, let's keep float on container */
+    animation: float 3s ease-in-out infinite;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    /* Pulse effect */
+    animation: pulse 2s infinite;
+}
+
+.info-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.divider {
+    color: #bdc3c7;
+    font-size: 1.2rem;
+}
+
+.class {
+    font-size: 1rem;
+    color: #7f8c8d;
+    font-weight: 500;
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: 500;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    font-size: 0.95rem;
+}
+
+.social-btn:hover {
+    transform: translateY(-5px) scale(1.1);
+    /* Pop effect */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.social-btn.whatsapp {
+    background-color: #25D366;
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+}
+
+.social-btn.instagram {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    box-shadow: 0 5px 15px rgba(188, 24, 136, 0.4);
+}
+
+.social-btn i {
+    font-size: 1.2rem;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7);
+    }
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+    }
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Staggered Animation Item */
+.animate-item {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-item:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+/* Image */
+.animate-item:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+/* Name */
+.animate-item:nth-child(3) {
+    animation-delay: 0.5s;
+}
+
+/* School */
+.animate-item:nth-child(4) {
+    animation-delay: 0.7s;
+}
+
+/* RPL Desc */
+.animate-item:nth-child(5) {
+    animation-delay: 0.9s;
+}
+
+/* Buttons */
+
+.rpl-description {
+    background: #f1f2f6;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+    color: #555;
+    line-height: 1.4;
+    border-left: 4px solid #3498db;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.rpl-description:hover {
+    transform: scale(1.02);
+    /* Slight zoom on hover */
+}
+
+.rpl-description h3 {
+    font-size: 1rem;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+/* Running Text Animation */
+.running-text-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 10px 0;
+    overflow: hidden;
+    white-space: nowrap;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.running-text {
+    display: inline-block;
+    padding-left: 100%;
+    animation: marquee 20s linear infinite;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translate(0, 0);
+    }
+
+    100% {
+        transform: translate(-100%, 0);
+    }
+}
+
+/* Navigation Buttons */
+.nav-btn {
+    margin-top: 20px;
+    background-color: #34495e;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: #2c3e50;
+}
+
+.next-btn {
+    background-color: #3498db;
+}
+
+.next-btn:hover {
+    background-color: #2980b9;
+}
+
+/* Slide Mechanism */
+.slides-wrapper {
+    position: relative;
+    width: 350px;
+    height: auto;
+}
+
+.profile-card {
+    display: none;
+    /* Hide all slides by default */
+    width: 100%;
+    animation: fadeIn 0.5s ease;
+}
+
+.profile-card.active {
+    display: block;
+    /* Show active slide */
+}
+
+.contact-title {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.contact-subtitle {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.profile-img.small {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 10px;
+}

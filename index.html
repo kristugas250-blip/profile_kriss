@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartu Profil Siswa</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="running-text-container">
+        <p class="running-text">SELAMAT DATANG di website profil saya</p>
+    </div>
+
+    <div class="slides-wrapper">
+        <!-- SLIDE 1: Profile Info -->
+        <div class="profile-card slide active" id="slide1">
+            <div class="image-container animate-item">
+                <img src="https://ui-avatars.com/api/?name=Siswa+Teladan&background=random&size=128" alt="Foto Profil"
+                    class="profile-img">
+            </div>
+
+            <div class="info-container animate-item" style="flex-direction: column; gap: 5px;">
+                <h2 class="name">KRISTIANO</h2>
+                <p class="class">Kelas XI RPL</p>
+            </div>
+
+            <p class="school animate-item">SMKN 6 SURAKARTA</p>
+
+            <div class="rpl-description animate-item">
+                <h3>Skill</h3>
+                <p>HTML,JavaScript</p>
+                <div style="margin-top: 10px;"></div>
+                <h3>Hobi</h3>
+                <p>motoran, Gaming,Tennis</p>
+            </div>
+
+            <button class="nav-btn next-btn animate-item" onclick="nextSlide()">Kontak Saya ➔</button>
+        </div>
+
+        <!-- SLIDE 2: Social Media -->
+        <div class="profile-card slide" id="slide2">
+            <div class="image-container">
+                <img src="https://ui-avatars.com/api/?name=Siswa+Teladan&background=random&size=128" alt="Foto Profil"
+                    class="profile-img small">
+            </div>
+
+            <h2 class="contact-title">Hubungi Saya</h2>
+            <p class="contact-subtitle">Silahkan klik tombol di bawah ini:</p>
+
+            <div class="social-buttons">
+                <a href="https://wa.me/6281234567890" target="_blank" class="social-btn whatsapp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="https://instagram.com/kristiano_setiawan" target="_blank" class="social-btn instagram">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+            </div>
+
+            <div class="buttons-container" style="margin-top: 20px;">
+                <button class="nav-btn back-btn" onclick="prevSlide()">⬅ Kembali</button>
+                <button class="nav-btn finish-btn" onclick="finishSlide()"
+                    style="background-color: #e74c3c; margin-left: 10px;">Keluar ➡</button>
+            </div>
+        </div>
+
+        <!-- SLIDE 3: Thank You -->
+        <div class="profile-card slide" id="slide3">
+            <div class="image-container">
+                <img src="https://ui-avatars.com/api/?name=Terimakasih&background=random&size=128" alt="Terimakasih"
+                    class="profile-img">
+            </div>
+
+            <h2 class="name" style="margin-bottom: 10px;">Terimakasih</h2>
+            <p class="class" style="color: #555;">sudah mengunjungi profil kami</p>
+
+            <button class="nav-btn" onclick="location.reload()"
+                style="margin-top: 20px; background-color: #27ae60;">Ulangi ↺</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
